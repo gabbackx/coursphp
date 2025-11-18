@@ -13,8 +13,10 @@ require_once '../src/autoload.php';
     <title>Accueil</title>
     <link rel="stylesheet" href="/styles/main.css">
 </head>
-<body>
+<body class="fond">
+    <div class="blur">
+    </div>
      <?php include '../template/navbar.php'; ?>
-<h1>Vous êtes <?php echo $isLoggedIn ? 'connecté' : 'déconnecté'; ?>.</h1>
+<h1 class="yahoo">Vous êtes <?php echo $isLoggedIn ? 'connecté' : 'déconnecté'; ?>.</h1>
 </body>
 </html>

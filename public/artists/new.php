@@ -4,20 +4,10 @@ require_once '../../src/autoload.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
    if (
-    !isset($_POST['name'])
-    || !isset($_POST['thumbnailUrl'])
-    || !isset($_POST['description'])
-   ) {
-    die('Le formulaire est incomplet');
+    !Utils::verifyParams(['name', 'thumbnailUrl', 'description'])) {
+        die('Le formulaire est incomplet');
    }
 
-   if (
-    empty($_POST['name'])
-    || empty($_POST['thumbnailUrl'])
-    || empty($_POST['description'])
-   ) {
-    die('Tous les champs requis doivent être renseignés');
-   }
 
    $request = (new Database())->getConnection()->prepare(
     'INSERT INTO artists (name, thumbnailUrl, description) VALUES (:name, :thumbnailUrl, :description)'

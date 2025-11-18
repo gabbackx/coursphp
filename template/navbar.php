@@ -1,6 +1,6 @@
 <?php
 
-    require_once __DIR__ . '/../src/autoload.php'
+    require_once __DIR__ . '/../src/autoload.php';
 
 
 ?>
@@ -20,7 +20,15 @@
         </li>
 
         <li>
-            <a href="/tracks/index.php">Tracks</a>
+            <a href="/releases/show.php">Tracks</a>
+        </li>
+
+        <li style="margin-left: auto; font-weight:bolder;">
+            <?php if ($isLoggedIn) { ?>
+                </b><a href="/logout.php">Déconnexion</a>
+                <?php } else { ?>
+                <a href="/login.php">Se connecter</a>
+            <?php } ?>
         </li>
 
     </ul>

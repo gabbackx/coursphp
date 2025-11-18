@@ -46,7 +46,6 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Connexion</title>
-
     <style>
         button {
             padding: 7px;
@@ -56,9 +55,10 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
             border: indianred;
         }
     </style>
+    <link rel="stylesheet" href="/styles/main.css">
 </head>
 <body>
-    
+<div id="loginb">
     <form action="" method="post">
     <div>
         <label for="email">Adresse email</label>
@@ -72,6 +72,6 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <button type="submit">Se connecter</button>
 </form>
-
+</div>
 </body>
 </html>

@@ -35,7 +35,7 @@ $releases = $request->fetchAll();
     <tbody>
         <?php foreach ($releases as $release) { ?>
         <tr>
-            <td><?php echo $release['id'] ?></td>
+            <td class="td1"><?php echo $release['id'] ?></td>
             <td>
                 <div class="cona">
                     <img src="<?php echo $release['thumbnailUrl']; ?>" alt="alb">
@@ -43,16 +43,15 @@ $releases = $request->fetchAll();
                 </div>
             </td>
             <td>
-                <div>
+                <div class="cona">
                     <?php echo $release['releasedAt']; ?>
                 </div>
             </td>
 
 
             <td>
-                <div style="padding: 1rem;">
-                    <a href="../releases/edit.php?id=<?php echo $release['id']; ?>">Modifier</a>
-                    <a href="#">Supprimer</a>
+               <div class="cona" id="mod">
+                    <a href="../releases/edit.php?id=<?php echo $release['id']; ?>">Modifier</a><span></span><a href="#">Supprimer</a>
                 </div>
                 
             </td>

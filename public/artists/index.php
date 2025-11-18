@@ -35,7 +35,7 @@ $artists = $request->fetchAll();
     <tbody>
         <?php foreach ($artists as $artist) { ?>
         <tr>
-            <td><?php echo $artist['id'] ?></td>
+            <td class="td1"><?php echo $artist['id'] ?></td>
             <td>
                 <div class="cona">
                     <img src="<?php echo $artist['thumbnailUrl']; ?>" alt="alb">
@@ -43,16 +43,15 @@ $artists = $request->fetchAll();
                 </div>
             </td>
             <td>
-                <div>
+                <div class="cona">
                     <?php echo $artist['description']; ?>
                 </div>
             </td>
 
 
             <td>
-                <div style="padding: 1rem;">
-                    <a href="../artists/edit.php?id=<?php echo $artist['id']; ?>">Modifier</a>
-                    <a href="#">Supprimer</a>
+                <div class="cona" id="mod">
+                    <a href="../artists/edit.php?id=<?php echo $artist['id']; ?>">Modifier</a><span></span><a href="#">Supprimer</a>
                 </div>
                 
             </td>
